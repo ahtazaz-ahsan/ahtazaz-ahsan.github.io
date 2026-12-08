@@ -75,10 +75,27 @@
       border-radius: 14px;
       box-shadow: 0 10px 30px rgba(0,0,0,0.3);
     }
-    header { margin-bottom: 2rem; border-bottom: 1px solid #334155; padding-bottom: 1.5rem; }
-    h1 { font-size: 2rem; font-weight: 700; letter-spacing: -0.02em; }
-    .subtitle { color: var(--accent); font-size: 1.1rem; font-weight: 500; margin-top: 0.25rem; }
-    .location { color: var(--muted); font-size: 0.95rem; margin-top: 0.25rem; }
+    header {
+      display: flex;
+      align-items: center;
+      gap: 1.5rem;
+      margin-bottom: 2rem;
+      border-bottom: 1px solid #334155;
+      padding-bottom: 1.5rem;
+    }
+    .avatar {
+      width: 105px;
+      height: 105px;
+      border-radius: 50%;
+      object-fit: cover;
+      object-position: top center;
+      background: #ffffff;
+      border: 3px solid var(--accent);
+      flex-shrink: 0;
+    }
+    h1 { font-size: 1.85rem; font-weight: 700; letter-spacing: -0.02em; }
+    .subtitle { color: var(--accent); font-size: 1.05rem; font-weight: 500; margin-top: 0.2rem; }
+    .location { color: var(--muted); font-size: 0.92rem; margin-top: 0.2rem; }
     h2 { font-size: 1.2rem; margin: 1.75rem 0 0.75rem; color: var(--accent); }
     p { color: #e2e8f0; margin-bottom: 1rem; }
     ul { list-style: none; }
@@ -96,14 +113,20 @@
       font-size: 0.9rem;
     }
     .links a:hover { opacity: 0.9; }
+    @media (max-width: 540px) {
+      header { flex-direction: column; text-align: center; }
+    }
   </style>
 </head>
 <body>
   <main class="container">
     <header>
-      <h1>Syed Ahtazaz Ahsan Shah</h1>
-      <div class="subtitle">AI Engineer — Prompt Engineering Specialist</div>
-      <div class="location">Mansehra, Pakistan (Originally from Kaghan Valley)</div>
+      <img src="profile.jpg" alt="Syed Ahtazaz Ahsan Shah" class="avatar" />
+      <div>
+        <h1>Syed Ahtazaz Ahsan Shah</h1>
+        <div class="subtitle">AI Engineer — Prompt Engineering Specialist</div>
+        <div class="location">Mansehra, Pakistan (Originally from Kaghan Valley)</div>
+      </div>
     </header>
 
     <section>
